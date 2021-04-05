@@ -8,7 +8,7 @@ Thank you!
 
 ## System Requirements
 
-This project comes with a Docker container that can be used for development ([see here](docker_setup.md) for more information and setup instructions).
+This project comes with a Docker container that can be used for development ([see here](https://github.com/Michael-Purser/self_balancing_robot/wiki/docker_setup) for more information and setup instructions).
 The container is already set up to meet the requirements listed below.
 
 If you wish to contribute to this project using the Docker container, you can ignore this section and skip ahead to the [Developer Setup](#developer-setup) section.
