@@ -1,0 +1,17 @@
+# Robot Dynamics
+
+Here is a matrix:
+
+\begin{equation*}
+A_{m,n} =
+\begin{pmatrix}
+a_{1,1} & a_{1,2} & \cdots & a_{1,n} \\
+a_{2,1} & a_{2,2} & \cdots & a_{2,n} \\
+\vdots  & \vdots  & \ddots & \vdots  \\
+a_{m,1} & a_{m,2} & \cdots & a_{m,n}
+\end{pmatrix}
+\end{equation*}
+
+Here's a sentence with a footnote.<sup>[1](#myfootnote1)</sup>
+
+<a name="myfootnote1"><sup>1</sup></a>: Footnote content goes here
