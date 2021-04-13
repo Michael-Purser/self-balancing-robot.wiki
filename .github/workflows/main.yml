@@ -1,0 +1,19 @@
+on:
+  push:
+    branches:
+      - master
+
+jobs:
+  test_job:
+    runs-on: ubuntu-latest
+    name: Convert documentation files
+    steps:
+    - name: Checkout
+      uses: actions/checkout@v2
+    - name: Convert markdown files
+      uses: ./.github/
+    - name: Autocommit changes
+      uses: docker://cdssnc/auto-commit-github-action
+      with:
+        args: Auto-generate docs markdown files
+        secrets: ${{ secrets.GITHUB_TOKEN }}

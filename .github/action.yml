@@ -1,0 +1,6 @@
+# action.yml
+name: 'Convert Documentation Files'
+description: 'Converts documentation src files to markdown with embedded latex images'
+runs:
+  using: 'docker'
+  image: 'Dockerfile'
